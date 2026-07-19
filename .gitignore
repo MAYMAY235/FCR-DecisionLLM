@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Streamlit
+.streamlit_runtime/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.local.env
+.env
+
+# Model artifacts (uncomment to ignore)
+# artifacts/*.joblib
+# artifacts/*.pt
+
+# Data files
+*.xlsx
+*.xls
+*.csv
+
+# Streamlit secrets
+.streamlit/secrets.toml

@@ -1,0 +1,23 @@
+name: fcr-agent
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - scikit-learn
+  - pytorch
+  - cpuonly
+  - requests
+  - pip:
+      - streamlit
+      - openai
+      - openpyxl
+      - joblib
+      - catboost
+      - xgboost
+      - lightgbm
+      - matplotlib
